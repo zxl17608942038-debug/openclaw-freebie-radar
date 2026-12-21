@@ -19,13 +19,13 @@ OpenClaw is the orchestrator, not a code-writing wrapper:
 - **State** — `output/state.json` + `output/items.jsonl` form the dedup ledger the agent maintains across runs, alongside run/push journals. That cross-run memory is why this lives in OpenClaw instead of a cron'd script.
 - **Scheduling** — OpenClaw cron drives the 30-minute patrol and the 08:00 daily report; a `HEARTBEAT.md` checklist catches a missed patrol and surfaces unacknowledged urgent items.
 
-A real first run (2026-12-21) found 8 new items across 3 categories with all three sources healthy, and tracked 18 free OpenRouter models for future diffs.
+Real runs on 2026-12-21 (OpenClaw 2026.12.16, free model endpoint, zero cost): the first patrol found 8 new items across 3 categories with all three sources healthy and tracked 18 free OpenRouter models; a later agent patrol added 2 more (ledger 8 -> 10 items); the next agent patrol returned `new_count=0, urgent=0, source_status={'V2EX': 'ok(5)', 'OpenRouter': 'ok(0)', 'Xianbao': 'ok(7)'}` — dedup working, agent stayed silent except its run-log line. Session logs are in `output/agent-*.log`.
 
 ## Demo
 
 <!-- Insert ≤2-minute demo video: onboard → "run a freebie-radar patrol" →
      agent calls the tool → urgent push + ledger update → daily report. -->
-[Demo video link here]
+Demo video (60s): `demo.mp4` in the repo root — upload to DEV/YouTube and paste the embed link here before publishing.
 
 ## Track
 
@@ -33,7 +33,7 @@ A real first run (2026-12-21) found 8 new items across 3 categories with all thr
 
 ## Setup
 
-Public repo: [link here]. `npm install -g openclaw@latest`, `openclaw onboard` with any model (local/free works), point the workspace at the repo, and ask the agent to run a patrol. No paid services required.
+Public repo: https://github.com/zxl17608942038-debug/openclaw-freebie-radar . `npm install -g openclaw@latest`, `openclaw onboard` with any model (local/free works), point the workspace at the repo, and ask the agent to run a patrol. No paid services required.
 
 ## Disclosure
 

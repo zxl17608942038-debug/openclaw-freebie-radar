@@ -32,6 +32,10 @@ python3 skills/freebie-radar/radar_tool.py scan    # tool alone (what the agent 
 `output/sample-scan.json`: 8 new items, 0 urgent, sources
 V2EX ok(5) / OpenRouter ok(0, 18 free models tracked) / Xianbao ok(5).
 `output/daily-sample.md` is the grouped daily report from that run.
+Later agent patrols (2026-12-21): ledger grew 8 -> 10 items, then a patrol
+returned new_count=0 / urgent=0 with all sources ok (dedup silence);
+see `output/run-log.md` and `output/agent-freelm1.log`.
+Demo: `demo.mp4` (60s, rendered from the real run evidence).
 
 ## Disclosure
 Built for the OpenClaw Challenge Round 2 (Workshop Wonders). The category
