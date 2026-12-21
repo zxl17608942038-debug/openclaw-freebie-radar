@@ -1,0 +1,8 @@
+node_modules/
+workspace/.git/
+workspace/AGENTS.md
+workspace/BOOTSTRAP.md
+workspace/IDENTITY.md
+workspace/SOUL.md
+workspace/USER.md
+workspace/skills/

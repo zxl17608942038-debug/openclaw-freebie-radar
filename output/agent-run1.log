@@ -1,0 +1,2 @@
+openclaw: SECURITY WARNING: Node.js 24.22.1 is below the recommended security patch level: it lacks the December 9, 2026 Node.js security fixes. Upgrade to Node 24.24.0+ on the 24.x line or Node 26.15.1+.
+[openclaw] log directory unavailable; records dropped (file=openclaw-freebie--radar-2026-12-21.log): Directory $HOME is writable by group or others and has no sticky bit. Have its owner run chmod go-w "$HOME" for a private directory or chmod +t "$HOME" for a shared temp directory.
